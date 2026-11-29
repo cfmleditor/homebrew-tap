@@ -9,23 +9,23 @@ class Clif < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/cfmleditor/clif/releases/download/v0.7.7/clif-darwin-arm64.tar.gz"
-      sha256 "d5b0b1925f2f401cf44fb44799922cf0758e681cfa334dfab9590882b73198d7"
+      url "https://github.com/cfmleditor/clif/releases/download/v0.8.0/clif-darwin-arm64.tar.gz"
+      sha256 "cd3c15e0c5688591591086ef59d61c628442b4a985939c36a40f79c3bdbbb40c"
     end
     on_intel do
-      url "https://github.com/cfmleditor/clif/releases/download/v0.7.7/clif-darwin-amd64.tar.gz"
-      sha256 "f68674c25f18b283b9863917827788a8ff30f8df38522119087748e4adfad3cb"
+      url "https://github.com/cfmleditor/clif/releases/download/v0.8.0/clif-darwin-amd64.tar.gz"
+      sha256 "60792986b954ac7eefa4ac8d15434c047a751e9a708813c632f50910f87df673"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/cfmleditor/clif/releases/download/v0.7.7/clif-linux-arm64.tar.gz"
-      sha256 "0841deeb61f6681978ea31ba1499446897d128779d368a188ec6f01b1e39f0c9"
+      url "https://github.com/cfmleditor/clif/releases/download/v0.8.0/clif-linux-arm64.tar.gz"
+      sha256 "69d4adbfc6a5f36bb8bd839493257b94898674ae6b82f5051a6c1f7b0ee5de48"
     end
     on_intel do
-      url "https://github.com/cfmleditor/clif/releases/download/v0.7.7/clif-linux-amd64.tar.gz"
-      sha256 "3db017233867c01a2002c8b2ffef79f7cc5d1ca60d7b8aa2b59e92986ebcf56f"
+      url "https://github.com/cfmleditor/clif/releases/download/v0.8.0/clif-linux-amd64.tar.gz"
+      sha256 "be5cfbb832ff00274974176e2c5235f4a312cd083240d4f7b04bf23e26b78d74"
     end
   end
 
