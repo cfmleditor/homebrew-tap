@@ -3,8 +3,8 @@
 class ClifSource < Formula
   desc "CFML language server and command-line checks (built from source)"
   homepage "https://github.com/cfmleditor/clif"
-  url "https://github.com/cfmleditor/clif/releases/download/v0.8.2/clif-0.8.2-source.tar.gz"
-  sha256 "b09ef528a566c496e578f2d8ecc3a313051cdef58ccb04da97d68a3f317d896c"
+  url "https://github.com/cfmleditor/clif/releases/download/v0.8.3/clif-0.8.3-source.tar.gz"
+  sha256 "2f50c8395dcfea9ecc20d81a58fc10cee560f9d8db2f8817819ea98e85983c55"
   license "MIT"
   head "https://github.com/cfmleditor/clif.git", branch: "main"
 
